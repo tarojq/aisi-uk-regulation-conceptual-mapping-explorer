@@ -13,4 +13,4 @@ python -m pipeline.dashboard      # then open http://127.0.0.1:8050
 
 ## Hosting
 
-Deployed on Render from `render.yaml`: `app.py` wraps the dashboard in HTTP basic auth (user `examiner`, passphrase from the `DASH_PASSPHRASE` environment variable).
+Deployed on Render from `render.yaml`: `app.py` wraps the dashboard in HTTP basic auth (user `user`, passphrase from the `DASH_PASSPHRASE` environment variable).
