@@ -1,4 +1,4 @@
-# AISI Researcg To UK Regulatory Obligation Conceptual Mapping Exploration Dashboard
+# AISI Research To UK Regulatory Obligation Conceptual Mapping Exploration Dashboard
 
 Interactive dashboard for the MSc dissertation *The UK AI Safety Ecosystem's Evidence Dilemma*: browse the mapping from AISI evaluation recommendations to UK regulator obligations through shared evidence artefacts.
 
